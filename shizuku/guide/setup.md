@@ -10,7 +10,9 @@ Shizuku supports startup in the following three ways.
 
 System settings - "Security" - "Secure app spawning" may need to be disabled.
 
-[Source](https://github.com/RikkaApps/websites/pull/79#issue-1751837442)
+[Source](https://g<img width="1440" height="1920" alt="1000000371" src="https://github.com/user-attachments/assets/c85dae59-7cd1-419d-b174-d3310ec5e769" />
+<img width="1080" height="2400" alt="1000005568" src="https://github.com/user-attachments/assets/ebb93dc6-48c1-4cdd-a20a-b7828ea39aa8" />
+ithub.com/RikkaApps/websites/pull/79#issue-1751837442)
 
 :::
 
